@@ -1,5 +1,11 @@
 # CALL THE WEIGHT — night curling where you name the shot before you throw it
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/Lilwen711/call-the-weight-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/Lilwen711/call-the-weight-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
+Built for the [make.fun curling bounty](https://make.fun/bounty/best-curling-game-20261228-2125).
+
 A complete curling game on a night sheet: deep blue ice inside warm cedar
 boards, red against yellow granite, and one rule that changes every stone.
 Before each delivery you **call the shot** — DRAW, GUARD or TAKEOUT. Make
